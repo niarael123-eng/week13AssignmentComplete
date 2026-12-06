@@ -1,0 +1,47 @@
+body{
+    background-color: pink;
+    margin: auto;
+    padding: 25px;
+}
+
+nav{
+    background-color: white;
+    padding: 5px;
+    margin: 10px;
+    box-sizing: border-box;
+    border: 2px solid black;
+    width: 300px;
+    height: 30px;
+}
+
+p{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+}
+
+h1{
+    font: bold;
+}
+
+h2{
+    font: bold;
+}
+
+#originYoga{
+    font:bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+img{
+    width:250px;
+    height: 200px;
+}
+
+#easyPose{
+    width: 500px;
+    height:400px;
+}
+
+ol{
+    font-weight: bold;
+}
